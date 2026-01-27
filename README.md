@@ -12,6 +12,7 @@ This project relies on the following major dependencies:
 *   [**matplotlib**]
 *   [**fpdf**]
 *   [**PIL**]
+*   [**os**]
 
 You can install these dependencies using the provided `requirements.txt` file:
 
